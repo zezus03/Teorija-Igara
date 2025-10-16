@@ -1,0 +1,40 @@
+C:\Users\Korisnik\Desktop\TIG\pr\bin\Debug\pr.exe.config
+C:\Users\Korisnik\Desktop\TIG\pr\bin\Debug\pr.exe
+C:\Users\Korisnik\Desktop\TIG\pr\bin\Debug\pr.pdb
+C:\Users\Korisnik\Desktop\TIG\pr\obj\Debug\pr.csproj.AssemblyReference.cache
+C:\Users\Korisnik\Desktop\TIG\pr\obj\Debug\pr.Form1.resources
+C:\Users\Korisnik\Desktop\TIG\pr\obj\Debug\pr.Properties.Resources.resources
+C:\Users\Korisnik\Desktop\TIG\pr\obj\Debug\pr.csproj.GenerateResource.cache
+C:\Users\Korisnik\Desktop\TIG\pr\obj\Debug\pr.csproj.CoreCompileInputs.cache
+C:\Users\Korisnik\Desktop\TIG\pr\obj\Debug\pr.exe
+C:\Users\Korisnik\Desktop\TIG\pr\obj\Debug\pr.pdb
+C:\Users\Korisnik\Desktop\TIG\pr\obj\Debug\pr.IzmeniDodaj.resources
+C:\Users\Korisnik\Desktop\TIG\pr\obj\Debug\pr.Stanje.resources
+C:\Users\Korisnik\Desktop\TIG\pr\obj\Debug\pr.Kolicina.resources
+C:\Users\dj\Desktop\Teorija Igara\pr\bin\Debug\pr.exe.config
+C:\Users\dj\Desktop\Teorija Igara\pr\bin\Debug\pr.exe
+C:\Users\dj\Desktop\Teorija Igara\pr\bin\Debug\pr.pdb
+C:\Users\dj\Desktop\Teorija Igara\pr\obj\Debug\pr.csproj.AssemblyReference.cache
+C:\Users\dj\Desktop\Teorija Igara\pr\obj\Debug\pr.Form1.resources
+C:\Users\dj\Desktop\Teorija Igara\pr\obj\Debug\pr.IzmeniDodaj.resources
+C:\Users\dj\Desktop\Teorija Igara\pr\obj\Debug\pr.Kolicina.resources
+C:\Users\dj\Desktop\Teorija Igara\pr\obj\Debug\pr.Properties.Resources.resources
+C:\Users\dj\Desktop\Teorija Igara\pr\obj\Debug\pr.Stanje.resources
+C:\Users\dj\Desktop\Teorija Igara\pr\obj\Debug\pr.csproj.GenerateResource.cache
+C:\Users\dj\Desktop\Teorija Igara\pr\obj\Debug\pr.csproj.CoreCompileInputs.cache
+C:\Users\dj\Desktop\Teorija Igara\pr\obj\Debug\pr.exe
+C:\Users\dj\Desktop\Teorija Igara\pr\obj\Debug\pr.pdb
+D:\Preuzimanja\Teorija Igara\pr\bin\Debug\pr.exe.config
+D:\Preuzimanja\Teorija Igara\pr\bin\Debug\pr.exe
+D:\Preuzimanja\Teorija Igara\pr\bin\Debug\pr.pdb
+D:\Preuzimanja\Teorija Igara\pr\obj\Debug\pr.csproj.AssemblyReference.cache
+D:\Preuzimanja\Teorija Igara\pr\obj\Debug\pr.exe.config
+D:\Preuzimanja\Teorija Igara\pr\obj\Debug\pr.Form1.resources
+D:\Preuzimanja\Teorija Igara\pr\obj\Debug\pr.IzmeniDodaj.resources
+D:\Preuzimanja\Teorija Igara\pr\obj\Debug\pr.Kolicina.resources
+D:\Preuzimanja\Teorija Igara\pr\obj\Debug\pr.Properties.Resources.resources
+D:\Preuzimanja\Teorija Igara\pr\obj\Debug\pr.Stanje.resources
+D:\Preuzimanja\Teorija Igara\pr\obj\Debug\pr.csproj.GenerateResource.cache
+D:\Preuzimanja\Teorija Igara\pr\obj\Debug\pr.csproj.CoreCompileInputs.cache
+D:\Preuzimanja\Teorija Igara\pr\obj\Debug\pr.exe
+D:\Preuzimanja\Teorija Igara\pr\obj\Debug\pr.pdb

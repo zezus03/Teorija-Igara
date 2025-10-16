@@ -1,0 +1,188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|c:\\users\\korisnik\\desktop\\tig\\teorija igara\\pr\\stanje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|solutionrelative:stanje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\kolicina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|solutionrelative:kolicina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\izmenidodaj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|solutionrelative:izmenidodaj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Kolicina.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|solutionrelative:Kolicina.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Stanje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|solutionrelative:Stanje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Kolicina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|solutionrelative:Kolicina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\IzmeniDodaj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92E36B2A-958E-4F85-8C01-9351D0926C95}|pr.csproj|solutionrelative:IzmeniDodaj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IzmeniDodaj.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\IzmeniDodaj.cs",
+              "RelativeDocumentMoniker": "IzmeniDodaj.cs",
+              "ToolTip": "D:\\Preuzimanja\\Teorija Igara\\pr\\IzmeniDodaj.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T17:20:19.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Stanje.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Stanje.cs",
+              "RelativeDocumentMoniker": "Stanje.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Stanje.cs [Design]",
+              "RelativeToolTip": "Stanje.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T17:11:41.722Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T17:04:10.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\Preuzimanja\\Teorija Igara\\pr\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T17:02:31.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Kolicina.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Kolicina.Designer.cs",
+              "RelativeDocumentMoniker": "Kolicina.Designer.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Kolicina.Designer.cs",
+              "RelativeToolTip": "Kolicina.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:10:23.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Kolicina.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Kolicina.cs",
+              "RelativeDocumentMoniker": "Kolicina.cs",
+              "ToolTip": "D:\\Preuzimanja\\Teorija Igara\\pr\\Kolicina.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T15:55:44.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Stanje.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Stanje.cs",
+              "RelativeDocumentMoniker": "Stanje.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Stanje.cs",
+              "RelativeToolTip": "Stanje.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAgwEYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T13:34:48.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Kolicina.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Kolicina.cs",
+              "RelativeDocumentMoniker": "Kolicina.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Kolicina.cs",
+              "RelativeToolTip": "Kolicina.cs",
+              "ViewState": "AgIAAJUAAAAAaWZmZmYWwIYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T13:34:48.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAcAAAAAZmZmZmYGwCsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T13:34:48.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IzmeniDodaj.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\IzmeniDodaj.cs",
+              "RelativeDocumentMoniker": "IzmeniDodaj.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\Desktop\\TIG\\Teorija Igara\\pr\\IzmeniDodaj.cs",
+              "RelativeToolTip": "IzmeniDodaj.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T13:34:48.957Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 177,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
